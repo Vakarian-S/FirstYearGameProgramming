@@ -214,6 +214,7 @@
     <ClInclude Include="Window.h" />
   </ItemGroup>
   <ItemGroup>
+    <Folder Include="images\" />
     <Folder Include="libraries\" />
   </ItemGroup>
   <ItemGroup>
