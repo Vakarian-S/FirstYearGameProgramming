@@ -62,7 +62,6 @@ void SkyBox::LoadCubeMap()
 
 void SkyBox::OnDestroy()
 {
-    glDeleteTextures(GL_TEXTURE_CUBE_MAP, &texture_id_);
     if (shader_ != nullptr)
     {
         delete shader_;
