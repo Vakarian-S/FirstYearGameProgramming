@@ -8,6 +8,7 @@
 #include "scenes/Scene2g.h"
 #include "scenes/Scene2p.h"
 #include "scenes/Scene3g.h"
+#include "scenes/Scene3p.h"
 
 
 SceneManager::SceneManager(): 
@@ -103,6 +104,9 @@ void SceneManager::HandleEvents() {
 			case SDL_SCANCODE_F6:
 				BuildNewScene(SCENE_NUMBER::SCENE3g);
 				break;
+			case SDL_SCANCODE_F7:
+				BuildNewScene(SCENE_NUMBER::SCENE3p);
+				break;
 
 			default:
 				break;
@@ -157,7 +161,7 @@ bool SceneManager::BuildNewScene(SCENE_NUMBER scene) {
 		break;
 
 	case SCENE_NUMBER::SCENE3p:
-		//currentScene = new Scene3p();
+		currentScene = new Scene3p();
 		status = currentScene->OnCreate();
 		break;
 
