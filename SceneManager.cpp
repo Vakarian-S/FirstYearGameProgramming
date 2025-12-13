@@ -3,7 +3,7 @@
 #include "Timer.h"
 #include "Window.h"
 #include "scenes/Scene0g.h"
-
+#include "scenes/Scene0p.h"
 
 
 SceneManager::SceneManager(): 
@@ -81,16 +81,14 @@ void SceneManager::HandleEvents() {
 			case SDL_SCANCODE_ESCAPE:
 				isRunning = false;
 				return;
-				
-
 			case SDL_SCANCODE_F1:
 				currentScene->OnDestroy();
-				//currentScene = new Scene2g();
+				currentScene = new Scene0g();
 				currentScene->OnCreate();
 				break;
 			case SDL_SCANCODE_F2:
 				currentScene->OnDestroy();
-				//currentScene = new Scene2p();
+				currentScene = new Scene0p();
 				currentScene->OnCreate();
 				break;
 				
@@ -129,7 +127,7 @@ bool SceneManager::BuildNewScene(SCENE_NUMBER scene) {
 		status = currentScene->OnCreate();
 		break;
 	case SCENE_NUMBER::SCENE0p:
-		//currentScene = new Scene0p();
+		currentScene = new Scene0p();
 		status = currentScene->OnCreate();
 		break;
 
