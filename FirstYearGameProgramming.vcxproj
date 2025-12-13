@@ -175,6 +175,7 @@
     <ClCompile Include="scenes\Scene1g.cpp" />
     <ClCompile Include="scenes\Scene2g.cpp" />
     <ClCompile Include="scenes\Scene2p.cpp" />
+    <ClCompile Include="scenes\Scene3g.cpp" />
     <ClCompile Include="Shader.cpp" />
     <ClCompile Include="SkyBox.cpp" />
     <ClCompile Include="Texture.cpp" />
@@ -199,6 +200,7 @@
     <ClInclude Include="scenes\Scene1g.h" />
     <ClInclude Include="scenes\Scene2g.h" />
     <ClInclude Include="scenes\Scene2p.h" />
+    <ClInclude Include="scenes\Scene3g.h" />
     <ClInclude Include="Shader.h" />
     <ClInclude Include="SkyBox.h" />
     <ClInclude Include="Texture.h" />
