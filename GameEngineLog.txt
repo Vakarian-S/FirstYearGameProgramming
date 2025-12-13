@@ -1,0 +1,19 @@
+Fri Dec 12 20:41:39 2025
+[INFO]: Starting the SceneManager
+[INFO]: OpenGL version: 4.6.0 NVIDIA 581.80
+[INFO]: Graphics card vendor NVIDIA Corporation
+[INFO]: Graphics card name NVIDIA GeForce RTX 4060 Laptop GPU/PCIe/SSE2
+[INFO]: GLSL Version 4.60 NVIDIA
+[INFO]: Created Scene0: 
+[INFO]: Loading assets Scene0: 
+[INFO]: Uniforms:
+"light_positions[0]" loc:0
+"modelMatrix" loc:3
+"myTexture" loc:4
+"projectionMatrix" loc:5
+"viewMatrix" loc:6
+
+[WARNING]: light_position :No such uniform name in file: C:\Users\sebas\RiderProjects\FirstYearGameProgramming\Shader.cpp on line: 247
+[INFO]: Deleting the SceneManager
+[INFO]: Deleting assets Scene0: 
+[INFO]: Deleted Scene0: 
