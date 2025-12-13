@@ -13,24 +13,17 @@ public:
     void HandleEvents();
 
 private:
-    enum class SCENE_NUMBER
+    enum class SCENE_NUMBER : uint8_t
     {
-        SCENE0g = 0,
-        SCENE0p,
-        SCENE1,
-        SCENE2,
-        SCENE3,
-        SCENE4,
-        SCENE5,
-        SCENE6,
-        SCENE1g,
-        SCENE2g,
-        SCENE2p,
-        SCENE3g,
-        SCENE3p,
-        SCENE4g,
-        SCENE4p,
-        SCENEextra
+        scene0_g = 0,
+        scene0_p,
+        scene1_g,
+        scene2_g,
+        scene2_p,
+        scene3_g,
+        scene3_p,
+        scene4_g,
+        scene4_p,
     };
 
     class Scene* currentScene;

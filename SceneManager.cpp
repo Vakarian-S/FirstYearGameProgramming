@@ -9,6 +9,7 @@
 #include "scenes/Scene2p.h"
 #include "scenes/Scene3g.h"
 #include "scenes/Scene3p.h"
+#include "scenes/Scene4g.h"
 
 
 SceneManager::SceneManager(): 
@@ -53,7 +54,7 @@ bool SceneManager::Initialize(std::string name_, int width_, int height_) {
 	}
 
 	/********************************   Default first scene   ***********************/
-		BuildNewScene(SCENE_NUMBER::SCENE0g);
+		BuildNewScene(SCENE_NUMBER::scene0_g);
 	/********************************************************************************/
 	return true;
 }
@@ -87,25 +88,28 @@ void SceneManager::HandleEvents() {
 				isRunning = false;
 				return;
 			case SDL_SCANCODE_F1:
-				BuildNewScene(SCENE_NUMBER::SCENE0g);
+				BuildNewScene(SCENE_NUMBER::scene0_g);
 				break;
 			case SDL_SCANCODE_F2:
-				BuildNewScene(SCENE_NUMBER::SCENE0p);
+				BuildNewScene(SCENE_NUMBER::scene0_p);
 				break;
 			case SDL_SCANCODE_F3:
-				BuildNewScene(SCENE_NUMBER::SCENE1g);
+				BuildNewScene(SCENE_NUMBER::scene1_g);
 				break;
 			case SDL_SCANCODE_F4:
-				BuildNewScene(SCENE_NUMBER::SCENE2g);
+				BuildNewScene(SCENE_NUMBER::scene2_g);
 				break;
 			case SDL_SCANCODE_F5:
-				BuildNewScene(SCENE_NUMBER::SCENE2p);
+				BuildNewScene(SCENE_NUMBER::scene2_p);
 				break;
 			case SDL_SCANCODE_F6:
-				BuildNewScene(SCENE_NUMBER::SCENE3g);
+				BuildNewScene(SCENE_NUMBER::scene3_g);
 				break;
 			case SDL_SCANCODE_F7:
-				BuildNewScene(SCENE_NUMBER::SCENE3p);
+				BuildNewScene(SCENE_NUMBER::scene3_p);
+				break;
+			case SDL_SCANCODE_F8:
+				BuildNewScene(SCENE_NUMBER::scene4_g);
 				break;
 
 			default:
@@ -131,52 +135,47 @@ bool SceneManager::BuildNewScene(SCENE_NUMBER scene) {
 	}
 
 	switch (scene) {
-	case SCENE_NUMBER::SCENE0g:
+	case SCENE_NUMBER::scene0_g:
 		currentScene = new Scene0g();
 		status = currentScene->OnCreate();
 		break;
-	case SCENE_NUMBER::SCENE0p:
+	case SCENE_NUMBER::scene0_p:
 		currentScene = new Scene0p();
 		status = currentScene->OnCreate();
 		break;
 
-	case SCENE_NUMBER::SCENE1g:
+	case SCENE_NUMBER::scene1_g:
 		currentScene = new Scene1g();
 		status = currentScene->OnCreate();
 		break;
 
-	case SCENE_NUMBER::SCENE2g:
+	case SCENE_NUMBER::scene2_g:
 		currentScene = new Scene2g();
 		status = currentScene->OnCreate();
 		break;
 
-	case SCENE_NUMBER::SCENE2p:
+	case SCENE_NUMBER::scene2_p:
 		currentScene = new Scene2p();
 		status = currentScene->OnCreate();
 		break;
 
-	case SCENE_NUMBER::SCENE3g:
+	case SCENE_NUMBER::scene3_g:
 		currentScene = new Scene3g();
 		status = currentScene->OnCreate();
 		break;
 
-	case SCENE_NUMBER::SCENE3p:
+	case SCENE_NUMBER::scene3_p:
 		currentScene = new Scene3p();
 		status = currentScene->OnCreate();
 		break;
 
-	case SCENE_NUMBER::SCENE4g:
-		//currentScene = new Scene4g();
+	case SCENE_NUMBER::scene4_g:
+		currentScene = new Scene4g();
 		status = currentScene->OnCreate();
 		break;
 
-	case SCENE_NUMBER::SCENE4p:
+	case SCENE_NUMBER::scene4_p:
 		//currentScene = new Scene4p();
-		status = currentScene->OnCreate();
-		break;
-
-	case SCENE_NUMBER::SCENEextra:
-		//currentScene = new SceneExtra();
 		status = currentScene->OnCreate();
 		break;
 

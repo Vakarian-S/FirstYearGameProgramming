@@ -177,6 +177,7 @@
     <ClCompile Include="scenes\Scene2p.cpp" />
     <ClCompile Include="scenes\Scene3g.cpp" />
     <ClCompile Include="scenes\Scene3p.cpp" />
+    <ClCompile Include="scenes\Scene4g.cpp" />
     <ClCompile Include="Shader.cpp" />
     <ClCompile Include="SkyBox.cpp" />
     <ClCompile Include="Texture.cpp" />
@@ -203,6 +204,7 @@
     <ClInclude Include="scenes\Scene2p.h" />
     <ClInclude Include="scenes\Scene3g.h" />
     <ClInclude Include="scenes\Scene3p.h" />
+    <ClInclude Include="scenes\Scene4g.h" />
     <ClInclude Include="Shader.h" />
     <ClInclude Include="SkyBox.h" />
     <ClInclude Include="Texture.h" />
@@ -231,8 +233,8 @@
     <Content Include="shaders\normalVert.glsl" />
     <Content Include="shaders\reflectionFrag.glsl" />
     <Content Include="shaders\reflectionVert.glsl" />
-    <Content Include="shaders\sceneExtra\mirrorFrag.glsl" />
-    <Content Include="shaders\sceneExtra\NoiseVert.glsl" />
+    <Content Include="shaders\Scene4g\mirrorFrag.glsl" />
+    <Content Include="shaders\Scene4g\NoiseVert.glsl" />
     <Content Include="shaders\skullFrag.glsl" />
     <Content Include="shaders\skullVert.glsl" />
     <Content Include="shaders\skyboxFrag.glsl" />
